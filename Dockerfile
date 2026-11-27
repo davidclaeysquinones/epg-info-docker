@@ -24,8 +24,9 @@ RUN apk update \
     && npm install pm2 -g \
     && mkdir $(echo "${BIN_FOLDER}/${EPG_FOLDER}") -p \
     && git -C $(echo "${BIN_FOLDER}") clone --depth 1 -b $(echo "${GIT_BRANCH} ${GIT_REPO}") \
+    && cd $WORKDIR \
     && git checkout --quiet "$GIT_COMMIT" \
-    && cd $WORKDIR && npm install && npm update \
+    && npm install && npm update \
     && rm -rf .sites \
     && rm -rf .husky \
     && rm -rf .github \
