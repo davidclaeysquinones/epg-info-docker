@@ -307,3 +307,5 @@ Sometimes a new version of this image will be bound to the same source commit. T
   [12-02-2026](https://github.com/iptv-org/epg/commit/cfad7d74b34847a5b1bb1b187df8bc664c8d8378)
 - 1.0.102
   [12-22-2026](https://github.com/iptv-org/epg/commit/6fe6f2444bf5ad4950dd9128497187d09faa6e3b)
+- 1.0.102
+  [12-31-2026](https://github.com/iptv-org/epg/commit/45ba26dde2d9768a9c81fd1b227d344d08544074)
